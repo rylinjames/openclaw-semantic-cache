@@ -4,6 +4,8 @@ An OpenClaw skill that caches LLM responses by meaning using Redis vector search
 
 **77x faster. 60-80% cost reduction. One command to install.**
 
+![Demo](demo.gif)
+
 ```bash
 clawhub install semantic-cache
 ```
